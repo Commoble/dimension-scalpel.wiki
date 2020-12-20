@@ -1,5 +1,5 @@
 ### Commands
-* remove
+* [remove](https://github.com/Commoble/dimension-scalpel/wiki/Remove)
 * remove_all
 * reset_dimension_registry
 * print
