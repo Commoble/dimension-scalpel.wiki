@@ -1,0 +1,27 @@
+The `remove` command unregisters a specific dimension from the server. Its usage is as follows:
+
+```
+/dimensionscalpel remove <dimension>
+```
+
+Where `<dimension>` is the dimension id of a dimension to remove and unregister, e.g. `niftydimensionmod:niftydimension`
+
+When unregistering a dimension in this manner, the following should be kept in mind:
+
+* **Ensure your server's save data is backed up before using this command**
+* When the dimension is unregistered, all players currently in that dimension will be kicked. It is safe for these players to rejoin the server, as players attempting to log into an invalid dimension will return to the overworld instead.
+* The dimension's world instance will persist until the server is restarted, but the server will not tick that world.
+* Save data for that dimension is *not* deleted, the world simply stops recognizing the dimension. The next time that the server starts while the mod or datapack that added that dimension is present, the dimension will be re-registered and re-loaded again, and the original save data will still be present.
+* If it is desired that the save data be deleted, the save folder can be deleted manually; the save folders for custom dimensions are found in the `/dimensions/` folder of your world folder.
+* Unregistering a dimension in this manner allows the mod or datapack that added the dimension to be safely removed from the server without triggering [MC-197860](https://bugs.mojang.com/browse/MC-197860). However, certain mods may cause their dimensions to be re-registered during runtime; it is recommended that after removing a dimension, the server be stopped at your earliest convenience so that the mod or datapack that added that dimension can be removed.
+* For safety purposes, vanilla dimensions cannot be unregistered by this command; attempting to invoke this command on a vanilla dimension will fail, and nothing will happen.
+
+
+When this command is being used to remove dimensions so that the mod or datapack that added can be safely removed from the server, this is the recommended order to do things in:
+
+* Use the remove command to unregister all dimensions belonging to that mod or datapack(s)
+* Stop the server
+* Remove the mod or datapack(s) from the server
+* Restart the server
+
+Removing the mod or datapack(s) before unregistering the dimension can trigger [MC-197860](https://bugs.mojang.com/browse/MC-197860). If this occurs, the reset_dimension_registry command can be used to restore your server's dimension registry.
