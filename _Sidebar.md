@@ -5,4 +5,4 @@
 * print
 
 ### Configs
-* Server Config
+* [Server Config](https://github.com/Commoble/dimension-scalpel/wiki/Server-Config)
