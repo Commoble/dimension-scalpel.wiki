@@ -11,7 +11,7 @@ This poses a problem for servers that wish to remove mods or datapacks, as if th
 
 ## Commands
 
-* remove
+* [remove]([remove](https://github.com/Commoble/dimension-scalpel/wiki/Remove))
 * remove_all
 * reset_dimension_registry
 * print
