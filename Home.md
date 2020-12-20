@@ -18,4 +18,4 @@ This poses a problem for servers that wish to remove mods or datapacks, as if th
 
 ## Configs
 
-* Server Config
+* [Server Config](https://github.com/Commoble/dimension-scalpel/wiki/Server-Config)
