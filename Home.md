@@ -9,13 +9,4 @@ This poses a problem for servers that wish to remove mods or datapacks, as if th
 
 **Always back up your save data before using Dimension Scalpel to remove and unregister dimensions.**
 
-## Commands
-
-* [remove](https://github.com/Commoble/dimension-scalpel/wiki/Remove)
-* remove_all
-* reset_dimension_registry
-* print
-
-## Configs
-
-* [Server Config](https://github.com/Commoble/dimension-scalpel/wiki/Server-Config)
+See the sidebar on the right for command listings.
