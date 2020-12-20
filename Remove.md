@@ -6,6 +6,8 @@ The `remove` command unregisters a specific dimension from the server. Its usage
 
 Where `<dimension>` is the dimension id of a dimension to remove and unregister, e.g. `niftydimensionmod:niftydimension`
 
+The minimum permission to use this command is by default 4 (singleplayer world owners with creative mode abilities, and dedicated server admins). This can be adjusted in the [server config](https://github.com/Commoble/dimension-scalpel/wiki/Server-Config).
+
 When unregistering a dimension in this manner, the following should be kept in mind:
 
 * **Ensure your server's save data is backed up before using this command**
