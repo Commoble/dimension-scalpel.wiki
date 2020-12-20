@@ -17,6 +17,7 @@ When unregistering a dimension in this manner, the following should be kept in m
 * If it is desired that the save data be deleted, the save folder can be deleted manually; the save folders for custom dimensions are found in the `/dimensions/` folder of your world folder.
 * Unregistering a dimension in this manner allows the mod or datapack that added the dimension to be safely removed from the server without triggering [MC-197860](https://bugs.mojang.com/browse/MC-197860). However, certain mods may cause their dimensions to be re-registered during runtime; it is recommended that after removing a dimension, the server be stopped at your earliest convenience so that the mod or datapack that added that dimension can be removed.
 * For safety purposes, vanilla dimensions cannot be unregistered by this command; attempting to invoke this command on a vanilla dimension will fail, and nothing will happen.
+** While this command is generally safe to use to unregister dimensions added by datapacks, dimensions added by mods are more dangerous to unregister, as the mod may be making assumptions that dimensionscalpel breaks or does not account for. Ensure your server's save data is backed up before using this command.**
 
 
 When this command is being used to remove dimensions so that the mod or datapack that added can be safely removed from the server, this is the recommended order to do things in:
@@ -26,4 +27,6 @@ When this command is being used to remove dimensions so that the mod or datapack
 * Remove the mod or datapack(s) from the server
 * Restart the server
 
-Removing the mod or datapack(s) before unregistering the dimension can trigger [MC-197860](https://bugs.mojang.com/browse/MC-197860). If this occurs, the reset_dimension_registry command can be used to restore your server's dimension registry.
+Removing the mod or datapack(s) before unregistering the dimension can trigger [MC-197860](https://bugs.mojang.com/browse/MC-197860). If this occurs, the [reset dimension registry](https://github.com/Commoble/dimension-scalpel/wiki/Reset-Dimension-Registry) command can be used to restore your server's dimension registry.
+
+See also the [remove all](https://github.com/Commoble/dimension-scalpel/wiki/Remove-All) command, which unregisters all custom dimensions instead of just one.
