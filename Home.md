@@ -7,6 +7,6 @@ When a mod or datapack that adds a custom dimension is removed from a server, a 
 
 This poses a problem for servers that wish to remove mods or datapacks, as if those mods or datapacks add custom dimensions, then removing them can damage the server's level file. The purpose of Dimension Scalpel is to solve these problems.
 
-**Always back up your save data before using Dimension Scalpel to remove and unregister dimensions.**
+**Be aware that while this is generally safe to use with databack-based dimensions, removing a dimension adding by a mod may cause strange behaviour due to unforseen assumptions made by that mod. Ensure your save data is backed up before using Dimension Scalpel to remove and unregister dimensions.**
 
 See the sidebar on the right for command listings.
