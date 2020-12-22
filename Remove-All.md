@@ -10,4 +10,4 @@ The minimum permission to use this command is by default 4 (singleplayer world o
 
 The rules and caveats for using this command are the same as that of the [remove command](https://github.com/Commoble/dimension-scalpel/wiki/Remove); this command merely unregisters every custom dimension instead of just one.
 
-As with the remove command, the save data of the worlds for the removed dimension will not be removed, and the next time the server starts, any still-existing mods or datapacks that add dimensions will re-register their dimensions as needed.
+As with the remove command, the save data of the worlds for the removed dimensions will not be removed, and the next time the server starts, any still-existing mods or datapacks that add dimensions will re-register their dimensions as needed.
